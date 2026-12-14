@@ -141,3 +141,8 @@ Build and run the entire stack using Docker Compose:
 ```bash
 docker-compose up --build
 ```
+
+## Simulation Results
+
+![NSGA-II Drone Optimization Pareto Frontier](docs/plots/drone_pareto_frontier.png)
+
